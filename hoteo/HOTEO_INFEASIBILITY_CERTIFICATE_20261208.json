@@ -1,0 +1,85 @@
+{
+  "instance": "neos-3603137-hoteo",
+  "miplib2017_v38_prior_status": "=unkn= (no_solution tag, 1 of 4 remaining in v38)",
+  "proven_status": "INFEASIBLE (UNSAT)",
+  "date_jst": "2026-12-08",
+  "author": "Satoshi Kawasaki (Independent Researcher)",
+  "disclosure": "Programs written with AI coding assistants and cross-checked with separate re-implementations; not yet reviewed by a specialist.",
+  "raw_mps": {
+    "filename": "neos-3603137-hoteo.mps.gz",
+    "decompressed_sha256": "fdf9ae41fb065cab8ee61b8a8509d01fe1141c3b76158e620ff894cd66ddae3a",
+    "columns_total": 4003,
+    "binaries": 3913,
+    "general_integers_1_to_8": 90,
+    "continuous": 0,
+    "rows_total": 10510,
+    "objective": "identically 0"
+  },
+  "exact_row_bijection": {
+    "graph_problem": "B_2-EPG (at most 2 bends per grid path, edge-intersection) representation of K_{4,5} on the 8x8 vertex grid {1..8}^2",
+    "part_A_vertices": [0, 1, 2, 3],
+    "part_B_vertices": [4, 5, 6, 7, 8],
+    "R0001_R0036": "36 equality rows enforcing X_{v,1}=X_{v,2}, X_{v,3}=X_{v,4}, Y_{v,0}=Y_{v,1}, Y_{v,2}=Y_{v,3} (reducing 90 coords to 54 coords: x0,x1,x3,y0,y2,y4 in {1..8} per v)",
+    "R0037_R0090": "54 orientation rows on C0001..C0009: o_v=1 => y4=y2 (HVH path), o_v=0 => x0=x1 (VHV path)",
+    "R0091_R7578": "7,488 reification rows (3,744 G/L pairs) enforcing C0170..C3913 <=> (coord_i >= coord_j)",
+    "R7579_R10490": "2,912 segment-overlap & witness-cap rows enforcing 0 shared unit grid edges among all 6+10=16 same-part pairs (point crossings and endpoint touches permitted)",
+    "R10491_R10510": "20 cross-part edge rows on witness binaries C0010..C0169 enforcing >= 1 shared unit grid edge among all 4*5=20 pairs in A x B"
+  },
+  "combinatorial_reduction": {
+    "unit_grid_edges_8x8": 112,
+    "distinct_nonempty_path_masks_8x8": 25536,
+    "eligible_A_masks_len_ge_5": 22936,
+    "eligible_B_masks_len_ge_4": 24352,
+    "active_line_deficiency_identity": "|R_act| + |C_act| + sum_{v=0..8} (3 - s_act(v)) <= 3*(4 + 5) - 4*5 = 7",
+    "feasible_LH_ge_LV_shapes": ["(5,2)", "(4,3)", "(4,2)", "(3,3)", "(3,2)", "(2,2)"],
+    "LV_eq_1_shapes_forest_feasible": 0,
+    "canonical_skeletons_8x8": 4332723,
+    "forest_feasible_skeletons_8x8": {
+      "(5,2)": 29035,
+      "(4,3)": 1008085,
+      "(4,2)": 82107,
+      "(3,3)": 397127,
+      "(3,2)": 29429,
+      "(2,2)": 257,
+      "total": 1546040
+    }
+  },
+  "exhaustive_decision_results": {
+    "positive_control_K44_8x8": {"status": "SAT", "time_s_2d": 0.441, "time_s_1d_factorized": 0.741},
+    "positive_control_K53_8x8": {"status": "SAT", "time_s_2d": 0.245, "time_s_1d_factorized": 0.075},
+    "K45_5x5_shag_superset": {"status": "UNSAT", "time_s_2d": 0.041, "time_s_1d_factorized": 0.202, "canon_skel": 836507, "forest_skel": 300417, "X_realizable": 779},
+    "K45_6x6": {"status": "UNSAT", "time_s_2d": 6.214, "time_s_1d_factorized": 1.259, "canon_skel": 2780908, "forest_skel": 1041002, "X_realizable": 8376},
+    "K45_7x7": {"status": "UNSAT", "time_s_1d_factorized": 3.466, "canon_skel": 3989956, "forest_skel": 1452553, "X_realizable": 35703},
+    "K45_8x8_neos_3603137_hoteo": {
+      "status": "UNSAT",
+      "time_s_1d_factorized": 7.239,
+      "time_s_no_forest_filter_audit": 38.981,
+      "canon_skel": 4332723,
+      "forest_skel": 1546040,
+      "X_realizable": 54987,
+      "both_XY_realizable_without_req_filter": 252557,
+      "max_achievable_K45_edges": 19,
+      "pure_2d_112bit_direct_crosscheck_8x8": {
+        "shape_2_2": {"status": "UNSAT", "tasks": 136, "a_cliques_2d": 5961820, "time_s": 1.142},
+        "shape_3_2": {"status": "UNSAT", "tasks": 448, "a_cliques_2d": 1130823248, "time_s": 357.631},
+        "shape_5_2": {"status": "UNSAT", "tasks": 161, "a_cliques_2d": 213338869, "time_s": 22.224}
+      }
+    },
+    "K45_9x9": {"status": "UNSAT", "time_s_1d_factorized": 14.085, "canon_skel": 4386895, "forest_skel": 1554468, "X_realizable": 59517},
+    "K45_10x10": {"status": "UNSAT", "time_s_1d_factorized": 29.412, "canon_skel": 4386895, "forest_skel": 1554468, "X_realizable": 59517},
+    "K45_11x11": {"status": "UNSAT", "time_s_1d_factorized": 59.119, "canon_skel": 4386895, "forest_skel": 1554468, "X_realizable": 59517}
+  },
+  "razors_edge_19_of_20_mps_witness": {
+    "mps_rows_satisfied": 10509,
+    "mps_rows_total": 10510,
+    "bound_violations": 0,
+    "integrality_violations": 0,
+    "unique_violated_row": "R10506 (L: lhs=0 > rhs=-1, corresponding to 1 missing edge of K_{4,5})"
+  },
+  "sibling_control_neos_3211096_shag": {
+    "decompressed_sha256": "4eca4d7b272334645fd59b43466613bd8c2071d764c5b8a9c13de3e897a31da7",
+    "decoded_structure": "Monotone B_2^m-EPG of K_{4,5} on 5x5 grid {1..5}^2 (R0001..R0072 enforce monotone coordinates)",
+    "miplib_parascip_time_s": 42484,
+    "our_5x5_superset_unsat_time_s": 0.041
+  }
+}

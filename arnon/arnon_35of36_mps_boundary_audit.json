@@ -1,0 +1,262 @@
+{
+  "instance": "neos-3355323-arnon",
+  "mps_gz_sha256": "79c32f6dfc7a1784ece68d4024eae739784b9c69adfc94ef7222a35cdacda5d7",
+  "mps_decompressed_sha256": "92c6037659245bdbe20444b3ae5ecb107495c716260c634050e3d08c1f5b6091",
+  "verdict": "INFEASIBLE_COMPUTER_ASSISTED_EXHAUSTIVE_SEARCH",
+  "equivalence_type": "projected_feasibility_equivalence",
+  "all_36_edge_rows_individually_removable": {
+    "verified_count": 36,
+    "row_range": "R21181..R21216",
+    "iis_necessity": "Every infeasible subsystem of neos-3355323-arnon must include all 36 edge-cover rows R21181..R21216."
+  },
+  "two_fractional_witness_lp_point": {
+    "fractional_columns": {
+      "C0254": "4/5",
+      "C0284": "1/5"
+    },
+    "integer_columns_kept": 10246,
+    "violated_rows_out_of_21216": 0,
+    "bound_violations": "0/1"
+  },
+  "degenerate_reparameterization_control": {
+    "geometric_segment": "H segment [2, 7] at y = 4 on vertex 0",
+    "param_ori1": {
+      "ori": 1,
+      "x": [
+        2,
+        7,
+        7,
+        7
+      ],
+      "y": [
+        4,
+        4,
+        4
+      ]
+    },
+    "param_ori0": {
+      "ori": 0,
+      "x": [
+        2,
+        2,
+        2,
+        7
+      ],
+      "y": [
+        4,
+        4,
+        4
+      ]
+    },
+    "total_differing_mps_columns": 297,
+    "differing_comparison_binary_columns_C0481_C10104": 286
+  },
+  "maximum_achievable_k66_edges_on_11x11": 35,
+  "target_k66_edges": 36,
+  "maximum_satisfiable_raw_mps_rows": 21215,
+  "total_raw_mps_rows": 21216,
+  "boundary_witness_35of36": {
+    "max_bound_viol_rational": "0/1",
+    "max_int_viol_rational": "0/1",
+    "fractional_int_count": 0,
+    "satisfied_rows": 21215,
+    "violated_rows": 1,
+    "unique_violated_row": "R21201",
+    "unique_missing_k66_edge": "3_8",
+    "violation_magnitude_rational": "1/1",
+    "paths": [
+      {
+        "vertex": 0,
+        "part": "A",
+        "ori": 0,
+        "x": [
+          4,
+          4,
+          8,
+          10
+        ],
+        "y": [
+          3,
+          4,
+          6
+        ]
+      },
+      {
+        "vertex": 1,
+        "part": "A",
+        "ori": 0,
+        "x": [
+          4,
+          4,
+          5,
+          9
+        ],
+        "y": [
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "vertex": 2,
+        "part": "A",
+        "ori": 0,
+        "x": [
+          5,
+          5,
+          7,
+          8
+        ],
+        "y": [
+          2,
+          3,
+          8
+        ]
+      },
+      {
+        "vertex": 3,
+        "part": "A",
+        "ori": 1,
+        "x": [
+          2,
+          5,
+          8,
+          8
+        ],
+        "y": [
+          5,
+          9,
+          10
+        ]
+      },
+      {
+        "vertex": 4,
+        "part": "A",
+        "ori": 0,
+        "x": [
+          1,
+          1,
+          6,
+          10
+        ],
+        "y": [
+          2,
+          6,
+          10
+        ]
+      },
+      {
+        "vertex": 5,
+        "part": "A",
+        "ori": 0,
+        "x": [
+          6,
+          6,
+          8,
+          9
+        ],
+        "y": [
+          3,
+          6,
+          8
+        ]
+      },
+      {
+        "vertex": 6,
+        "part": "B",
+        "ori": 0,
+        "x": [
+          4,
+          4,
+          5,
+          9
+        ],
+        "y": [
+          1,
+          6,
+          8
+        ]
+      },
+      {
+        "vertex": 7,
+        "part": "B",
+        "ori": 0,
+        "x": [
+          1,
+          1,
+          7,
+          11
+        ],
+        "y": [
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "vertex": 8,
+        "part": "B",
+        "ori": 0,
+        "x": [
+          1,
+          1,
+          6,
+          11
+        ],
+        "y": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "vertex": 9,
+        "part": "B",
+        "ori": 0,
+        "x": [
+          7,
+          7,
+          8,
+          11
+        ],
+        "y": [
+          3,
+          5,
+          10
+        ]
+      },
+      {
+        "vertex": 10,
+        "part": "B",
+        "ori": 1,
+        "x": [
+          4,
+          5,
+          7,
+          7
+        ],
+        "y": [
+          4,
+          6,
+          9
+        ]
+      },
+      {
+        "vertex": 11,
+        "part": "B",
+        "ori": 0,
+        "x": [
+          5,
+          5,
+          6,
+          8
+        ],
+        "y": [
+          1,
+          4,
+          9
+        ]
+      }
+    ]
+  }
+}
